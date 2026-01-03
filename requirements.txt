@@ -1,0 +1,5 @@
+streamlit==1.31.0
+clickhouse-connect==0.7.0
+pandas==2.2.0
+numpy==1.26.3
+faker==22.6.0
